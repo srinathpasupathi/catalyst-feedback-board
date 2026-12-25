@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Ideas</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Ideas</h1>
+    <p>What should we do next? Vote for the ideas you like, or add your own.</p>
+    <p id="notice" role="status"></p>
+
+    <details id="add">
+      <summary>Add an idea</summary>
+      <form id="form">
+        <label>Your idea in one line
+          <input name="title" maxlength="100" required autocomplete="off">
+        </label>
+        <label>Details (optional)
+          <textarea name="details" maxlength="1000" rows="4"></textarea>
+        </label>
+        <p class="hint">Everyone can read this. Please leave out names, contact details and anything private.</p>
+        <button>Send idea</button>
+      </form>
+    </details>
+
+    <label class="sort">Sort by
+      <select id="sort">
+        <option value="votes">Most votes</option>
+        <option value="newest">Newest</option>
+      </select>
+    </label>
+    <ul id="ideas" class="cards"></ul>
+    <p class="hint">You have one vote for each idea in this browser. The page keeps a random number here to recognise it. No account needed.</p>
+  </main>
+</body>
+</html>

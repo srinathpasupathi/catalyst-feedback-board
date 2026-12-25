@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "board_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "ADMIN_KEY_HASH": "replace-me",
+      "ADDRESS_SECRET": "replace-me",
+      "NEW_IDEAS": "pending"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

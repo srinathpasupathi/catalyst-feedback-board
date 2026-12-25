@@ -1,0 +1,8 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+REPO.json
+# Holds your admin key hash and the secret for network addresses
+functions/board_api/catalyst-config.json
