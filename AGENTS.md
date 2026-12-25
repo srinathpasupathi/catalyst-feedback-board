@@ -25,7 +25,7 @@ Public feedback board with votes on Catalyst by Zoho. Two static pages, one Adva
 - Use `@zcatalyst/auth` 1.0.1 and `@zcatalyst/datastore` 1.0.0, exact versions, Node 22 or later, stack `node24`. On Node 20 an unpinned install silently gives 0.0.x.
 - Do not add `zcatalyst-sdk-node`. It has been [deprecated since 1 October 2026](https://docs.catalyst.zoho.com/en/announcements/2026/js-sdk-launch/).
 - Pass `scope` to every `zcAuth.init`. Always pass the app to the service class, so calls run with the scope you chose.
-- `executeZCQLQuery` returns rows wrapped as `{ TableName: { ... } }`, numbers and counts as text, at most 300 rows. The first number in `LIMIT a, b` is a position that starts at 1.
+- `executeZCQLQuery` returns rows wrapped as `{ TableName: { ... } }`, numbers and counts as text, at most 300 rows by default. The first number in `LIMIT a, b` is a position that starts at 1.
 - `=` in ZCQL ignores upper and lower case, a unique column does not. Keep ids and hashes in lower case.
 - Failed calls reject with a plain object `{ statusCode, code, message }`. Log only `code` and `message`.
 - The SDK repeats a request after a connection error, so an insert can report a duplicate of itself. For a vote that means "voted". For an idea, the saved row is compared.
@@ -42,3 +42,7 @@ Public feedback board with votes on Catalyst by Zoho. Two static pages, one Adva
 - Take the last entry of `x-forwarded-for`, never the first. Catalyst keeps what the caller sent and adds an address at the end.
 - Store the hash of the visitor id and the keyed hash of the address, never the values.
 - Do not describe the vote as "one per person". See the README.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

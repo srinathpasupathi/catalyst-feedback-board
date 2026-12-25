@@ -213,6 +213,10 @@ If you show ideas somewhere else, for example in an email, escape them there.
 
 You need comments, accounts, merged duplicates, or votes that count as a decision. Use a finished product such as [Fider](https://github.com/getfider/fider). Use this when you want a small board that you can change, or a pattern for one row per person and thing.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking): take bookings without double booking
