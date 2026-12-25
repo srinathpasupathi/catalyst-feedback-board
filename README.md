@@ -213,6 +213,15 @@ If you show ideas somewhere else, for example in an email, escape them there.
 
 You need comments, accounts, merged duplicates, or votes that count as a decision. Use a finished product such as [Fider](https://github.com/getfider/fider). Use this when you want a small board that you can change, or a pattern for one row per person and thing.
 
+## Related examples
+
+- [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking): take bookings without double booking
+- [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals): submit, approve and reject expenses with an audit trail
+- [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk): tickets, replies and internal notes
+- [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests): let people ask for days off and keep every balance right
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT
