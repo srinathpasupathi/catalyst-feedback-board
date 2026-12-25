@@ -4,6 +4,8 @@ A public feedback board on [Catalyst by Zoho](https://catalyst.zoho.com/): visit
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 - One vote per visitor and idea, decided by a unique row. [What "one visitor" means here](#what-one-visitor-means) is less than you may hope.
 - Totals are counted from the vote rows. There is no counter that could be wrong.
 - New ideas wait for you by default. A small moderation page is included.
